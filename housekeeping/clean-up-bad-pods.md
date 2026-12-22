@@ -1,9 +1,9 @@
 **Contents**
-- [1. Bad pod with `Deployment` as parent](#1-bad-pod-with-deployment-as-parent)
-- [2. Bad pod with `Job` as parent](#2-bad-pod-with-job-as-parent)
-- [3. Bad pod with no parent object i.e. `sp-` pods](#3-bad-pod-with-no-parent-object-ie-sp--pods)
+- [Bad pod with `Deployment` as parent](#1-bad-pod-with-deployment-as-parent)
+- [Bad pod with `Job` as parent](#2-bad-pod-with-job-as-parent)
+- [Bad pod with no parent object i.e. `sp-` pods](#3-bad-pod-with-no-parent-object-ie-sp--pods)
 
-## 1. Bad pod with `Deployment` as parent
+## Bad pod with `Deployment` as parent
 
 Get problematic pods and their deployment name.
 
@@ -23,7 +23,7 @@ If the deployment has 1 healthy pod running, delete the unhealthy pod.
 k delete po <bad pod>
 ```
 
-## 2. Bad pod with `Job` as parent
+## Bad pod with `Job` as parent
 
 Note that the jobs can be a pre-hook or a post-hook job. Get the pod's owner.
 
@@ -49,7 +49,7 @@ If the job has been unsuccessfully running for many days, delete it.
 kubectl delete job <bad pod>
 ```
 
-## 3. Bad pod with no parent object i.e. `sp-` pods
+## Bad pod with no parent object i.e. `sp-` pods
 
 `sp-` pods are a common example of orphaned ShinyProxy pods and are created when a user tries to access a ShinyProxy app. Get the deployment name.
 
